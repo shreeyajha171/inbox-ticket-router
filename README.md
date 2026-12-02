@@ -10,7 +10,7 @@ Track: Automation (idea B1, Messy inbox to routed tickets)
 2. The model replies with a category, a priority and a one-line reason.
 3. The code looks up the owner team from the category, so the AI can't invent one.
 4. Empty, unclear or unreadable cases go to "Unsure / Human review".
-5. Every ticket in the fresh test is saved to tickets_log.csv.
+5. Every ticket from both test sets (20 in total) is saved to tickets_log.csv.
 
 ## Setup
 1. Get a free API key at aistudio.google.com.
@@ -32,6 +32,6 @@ Limits: the first set was used to tune the rules, so its 90% is optimistic. The 
 - Empty messages go straight to human review.
 - Unreadable or unexpected AI replies go to human review instead of crashing.
 - Owner comes from a fixed table, not from the AI.
-- Every ticket from the fresh test is saved to tickets_log.csv (time, message, result, reason), so each run leaves a visible record.
+- Every ticket from both test sets is saved to tickets_log.csv (time, message, result, reason), so each run leaves a visible record.
 
 All data in this repo is made up. No API keys are stored here.
