@@ -14,7 +14,7 @@ Track: Automation (idea B1, Messy inbox to routed tickets)
 
 ## Setup
 1. Get a free API key at aistudio.google.com.
-2. Open colab.research.google.com, choose File > Upload notebook, and upload colab.ipynb from this repo.
+2. Open colab.research.google.com, choose File > Upload notebook, and upload homingo.ipynb from this repo.
 3. In Colab, click the key icon (Secrets), add a secret named GEMINI_API_KEY with your key, and turn on Notebook access.
 4. Run the cells from top to bottom (Runtime > Run all). The notebook scores the first 10 test messages, then the 10 fresh ones, and writes tickets_log.csv.
 
