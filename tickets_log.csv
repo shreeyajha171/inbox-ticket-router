@@ -1,0 +1,21 @@
+time,message,category,priority,owner,reason
+2026-12-02T06:14:56,Wrong item delivered. I ordered a blue shirt and got a red one.,Delivery,Medium,Logistics team,"The wrong item was delivered, which is an error but does not block the user or include urgent phrasing."
+2026-12-02T06:14:56,can u tell me what time ur support is open on sundays?,General Question,Low,Front desk,The customer is asking a simple question about support hours.
+2026-12-02T06:14:57,"URGENT: cannot log in, my exam form is due in an hour",Account Access,High,Account team,The user cannot log in and used urgent language with an impending deadline.
+2026-12-02T06:14:57,The app shows an error 500 every time I upload my photo.,Technical Issue,Medium,Support engineers,"A specific feature is broken with an error 500, but the user is not completely blocked from using the app and did not use urgent words."
+2026-12-02T06:14:58,"mera order abhi tak nahi aaya, 8 din ho gaye",Delivery,Medium,Logistics team,"The customer is complaining that their order is 8 days late, which fits the medium priority criteria for delayed items."
+2026-12-02T06:14:58,Please send me a copy of my invoice for last month.,Billing,Low,Payments team,"The customer is requesting a copy of a past invoice, which is a routine request."
+2026-12-02T06:14:58,,Unsure,Low,Human review,Empty message.
+2026-12-02T06:14:59,asdfgh???,Unsure,Low,Human review,The message is too short and unclear to determine a specific category.
+2026-12-02T06:14:59,"My card was charged Rs 2,499 but I cancelled the order, refund asap please",Billing,High,Payments team,The customer was charged after cancellation and requested an immediate refund using urgent language.
+2026-12-02T06:15:00,Could you update the phone number on my profile?,Account Access,Low,Account team,The customer is making a routine request to update their phone number.
+2026-12-02T06:17:12,hey my payment failed again!! money got deducted but order not confirmed. need help asap,Billing,High,Payments team,The customer is experiencing a payment failure with deducted money and explicitly requested help ASAP.
+2026-12-02T06:17:12,App keeps crashing whenever I open the settings page. Using Android 13.,Technical Issue,Medium,Support engineers,"The app is crashing on the settings page, but the user is not completely blocked from using the service."
+2026-12-02T06:17:13,forgot my password and the reset email never comes,Account Access,High,Account team,The user is blocked from using the service due to a password reset issue.
+2026-12-02T06:17:13,"my parcel was supposed to come last Tuesday, still nothing. tracking says out for delivery since 5 days",Delivery,Medium,Logistics team,"The delivery is late and stuck on out for delivery, but there is no block or urgent request."
+2026-12-02T06:17:14,do you have a student discount?,General Question,Low,Front desk,The customer is asking a simple question about pricing and discounts.
+2026-12-02T06:17:14,"URGENT website is completely down, none of our customers can place orders",Technical Issue,High,Support engineers,The website is completely down and the message uses the urgent keyword.
+2026-12-02T06:17:15,bhai mera refund kab aayega? 10 din ho gaye,Billing,Medium,Payments team,"The customer is asking about a delayed refund, which involves a financial issue without complete blockage or urgent keywords."
+2026-12-02T06:17:15,hi,Unsure,Low,Human review,The message is too short and unclear to sort.
+2026-12-02T06:17:16,"I was charged twice for the same subscription this month, please fix. thanks",Billing,Medium,Payments team,The customer was charged twice but did not use urgent language.
+2026-12-02T06:17:16,Please change the email on my account from old@example.com to new@example.com,Account Access,Low,Account team,This is a routine request to change the account email.
